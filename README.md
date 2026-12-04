@@ -35,7 +35,7 @@ TypeError: 'NoneType' object is not iterable / 'NoneType' object is not subscrip
 ### Quick Start
 
 ```bash
-git clone https://github.com/Developum-AI-Engine/rtx5090-infinitetalk-patch.git
+git clone https://github.com/madbradsmith/rtx5090-infinitetalk-patch.git
 cd rtx5090-infinitetalk-patch
 
 # 1. Verify Blackwell sm_120, PyTorch SDPA, Transformers version, and patch status
@@ -70,6 +70,8 @@ Tested in live multi-node cloud production on December 4, 2026:
 | **8-Model Payload** | `33.89 GB` (Wan2.1 I2V 14B FP8, InfiniteTalk Single, LightX2V LoRA, Wan2.1 VAE, UMT5-XXL, CLIP Vision H, Wav2Vec2, MelBandRoformer) |
 | **Model Pull Throughput** | `230–295 MB/s` sustained per node |
 | **Compute Cost per Lip-Synced Clip** | `~$0.21–$0.23` (including model provisioning & auto-teardown) |
+
+![RTX 5090 Verified Production Proof](assets/rtx5090_verified_proof.png)
 
 ---
 
